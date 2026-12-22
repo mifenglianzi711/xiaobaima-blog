@@ -1,4 +1,4 @@
-# 小白马笔记 · 静态站
+# 小白马 · 静态站
 
 线上地址：https://blog.mifenglianzi.com
 
