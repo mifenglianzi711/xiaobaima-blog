@@ -2,13 +2,30 @@
 <html lang="zh-CN">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="description" content="小白马 —— 随手记课堂、读书和日常的个人博客。" />
     <meta name="theme-color" content="#f5f0eb" />
+    <link rel="canonical" href="https://blog.mifenglianzi.com/" />
+    <meta property="og:site_name" content="小白马" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="小白马 · 个人博客" />
+    <meta property="og:description" content="小白马 —— 随手记课堂、读书和日常的个人博客。" />
+    <meta property="og:url" content="https://blog.mifenglianzi.com/" />
+    <meta property="og:image" content="https://blog.mifenglianzi.com/og-cover.png" />
     <title>小白马 · 个人博客</title>
-    <script type="module" crossorigin src="./assets/index-D287YIoY.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-BotFe2ub.css">
+    <script>
+      // 旧链接是 #/post/<id> 这种 hash 路由，换成 /post/<id>/ 的真实路径
+      (function () {
+        var h = window.location.hash;
+        if (!h || h.indexOf("#/") !== 0) return;
+        var path = h.slice(1);
+        if (/^\/post\/[^/]+$/.test(path)) path += "/";
+        window.location.replace(path);
+      })();
+    </script>
+    <script type="module" crossorigin src="/assets/index-TjKBhB7Q.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-BotFe2ub.css">
   </head>
   <body>
     <div id="root"></div>
